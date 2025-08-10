@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SAMP RYZEN Hosting</title>
+  <link href="https://fonts.googleapis.com/css2?family=Comic+Neue:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Comic Neue', sans-serif; }
+    body { background: #f0f8ff; color: #333; line-height: 1.6; }
+    header { display: flex; justify-content: center; gap: 20px; padding: 15px; background: #5dade2; position: sticky; top: 0; z-index: 10; }
+    header a { color: white; text-decoration: none; font-weight: bold; transition: .3s; }
+    header a:hover { color: #d6eaf8; }
+    .hero {
+      background: linear-gradient(rgba(90,173,226,0.6), rgba(240,248,255,0.8)),
+                  url('https://images.unsplash.com/photo-1593642634443-44adaa06623a?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+      text-align: center; padding: 80px 20px; color: white;
+    }
+    .hero h1 { font-size: 2.5rem; margin-bottom: 10px; text-shadow: 1px 1px 3px rgba(0,0,0,0.3); }
+    .hero p { font-size: 1.2rem; margin-bottom: 20px; text-shadow: 1px 1px 3px rgba(0,0,0,0.3); }
+    .btn { display: inline-block; margin: 5px; padding: 10px 25px; background: #5dade2; color: white; border-radius: 25px; text-decoration: none; font-weight: bold; transition: all .3s ease; }
+    .btn:hover { background: #3498db; transform: scale(1.05); box-shadow: 0 4px 15px rgba(0,0,0,0.2); }
+    section { max-width: 1000px; margin: 50px auto; padding: 0 20px; }
+    .packages { display: grid; grid-template-columns: repeat(auto-fit,minmax(280px,1fr)); gap: 20px; }
+    .card { background: white; padding: 20px; border-radius: 10px; text-align: center; box-shadow: 0 4px 8px rgba(0,0,0,0.1); transition: .3s; }
+    .card:hover { transform: translateY(-5px); box-shadow: 0 6px 15px rgba(0,0,0,0.15); }
+    .card h3 { color: #5dade2; margin-bottom: 10px; }
+    .features { text-align: center; margin-top: 50px; }
+    .features h2 { color: #3498db; margin-bottom: 15px; }
+    .feature-item { margin-bottom: 10px; font-size: 1.1rem; }
+    .testimoni { margin-top: 50px; }
+    .testimoni h2 { color: #3498db; text-align: center; margin-bottom: 20px; }
+    .testimoni .client { margin-bottom: 10px; font-weight: bold; }
+    .testimoni p { margin-bottom: 10px; padding: 10px; background: white; border-left: 4px solid #5dade2; border-radius: 5px; }
+    footer { text-align: center; padding: 15px; background: #5dade2; color: white; margin-top: 50px; }
+  </style>
+</head>
+<body>
+  <header>
+    <a href="#home">Home</a>
+    <a href="#paket">Produk</a>
+    <a href="#discord">Discord</a>
+  </header>
+
+  <section class="hero" id="home">
+    <h1>SAMP RYZEN Hosting</h1>
+    <p>Hosting SAMP berperforma tinggi — didukung prosesor AMD Ryzen, proteksi DDoS, dan uptime stabil untuk komunitas servermu. Cocok untuk PC & HP.</p>
+    <a href="#paket" class="btn">Lihat Paket</a>
+    <a href="#order" class="btn">Order Sekarang</a>
+  </section>
+
+  <section id="paket">
+    <div class="packages">
+      <div class="card">
+        <h3>SAMP Budget</h3>
+        <p>Rp 50.000</p>
+        <p>Slots: 50</p>
+        <p>SSD 20GB • Ryzen 5</p>
+        <p>DDoS Proteksi • Uptime 99.9%</p>
+        <a href="#" class="btn">Beli</a>
+      </div>
+      <div class="card">
+        <h3>SAMP Cloud</h3>
+        <p>Rp 150.000</p>
+        <p>Slots: 150</p>
+        <p>SSD 50GB • Ryzen 7</p>
+        <p>Uptime 99.99% • Lokasi SG</p>
+        <a href="#" class="btn">Beli</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="features" id="fitur">
+    <h2>Kenapa Pilih SAMP RYZEN?</h2>
+    <div class="feature-item">⚡ Kecepatan Maksimal – Infrastruktur NVMe + CPU Ryzen</div>
+    <div class="feature-item">🛡 Proteksi DDoS – Server aman dari serangan</div>
+    <div class="feature-item">⏱ Uptime Terjamin – SLA tinggi & support 24/7</div>
+  </section>
+
+  <section class="testimoni" id="testimoni">
+    <h2>Testimoni Pelanggan</h2>
+    <div class="client">Andi</div>
+    <p>"Servernya super stabil, lag jarang banget. Support cepat jawab tiap jam!"</p>
+    <div class="client">Budi</div>
+    <p>"Harga terjangkau, performa premium. Rekomended buat komunitas kami."</p>
+    <div class="client">Sari</div>
+    <p>"Migrasi gampang dan tim support bantu terus sampai live. Mantap!"</p>
+  </section>
+
+  <footer>
+    © SAMP RYZEN Hosting — All rights reserved.
+  </footer>
+</body>
+</html>
