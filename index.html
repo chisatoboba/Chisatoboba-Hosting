@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SAMP Ryzen Hosting</title>
+
+<!-- Font Comic Neue -->
+<link href="https://fonts.googleapis.com/css2?family=Comic+Neue:wght@400;700&display=swap" rel="stylesheet">
+
+<style>
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Comic Neue', sans-serif;
+  }
+  body {
+    background-color: #f0f8ff;
+    color: #333;
+    line-height: 1.6;
+  }
+  /* HEADER */
+  header {
+    background-color: #5dade2;
+    color: white;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+  }
+  header h1 {
+    font-size: 1.5rem;
+  }
+  nav {
+    display: flex;
+    gap: 15px;
+  }
+  nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+  }
+  nav a:hover {
+    color: #d6eaf8;
+  }
+  .menu-btn {
+    display: none;
+    font-size: 1.5rem;
+    background: none;
+    border: none;
+    color: white;
+  }
+  /* HERO */
+  .hero {
+    background: linear-gradient(rgba(90, 173, 226, 0.6), rgba(240, 248, 255, 0.8)),
+                url('https://images.unsplash.com/photo-1535223289827-42f1e9919769?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+    text-align: center;
+    padding: 80px 20px;
+    color: white;
+  }
+  .hero h2 {
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.3);
+  }
+  .hero p {
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.3);
+  }
+  .btn {
+    display: inline-block;
+    padding: 10px 25px;
+    background-color: #5dade2;
+    color: white;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: all 0.3s ease;
+  }
+  .btn:hover {
+    background-color: #3498db;
+    transform: scale(1.05);
+    box-shadow: 0px 4px 15px rgba(0,0,0,0.2);
+  }
+  /* SECTION */
+  section {
+    padding: 50px 20px;
+    max-width: 1100px;
+    margin: auto;
+  }
+  h2.section-title {
+    text-align: center;
+    margin-bottom: 40px;
+    color: #3498db;
+  }
+  /* PACKAGES */
+  .packages {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+  }
+  .card {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0px 4px 8px rgba(0,0,0,0.1);
+    transition: 0.3s;
+  }
+  .card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0px 6px 15px rgba(0,0,0,0.15);
+  }
+  .card h3 {
+    margin-bottom: 10px;
+    color: #5dade2;
+  }
+  /* FEATURES */
+  .features {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    text-align: center;
+  }
+  .feature {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 8px rgba(0,0,0,0.05);
+  }
+  /* TESTIMONI */
+  blockquote {
+    background: white;
+    padding: 20px;
+    border-left: 5px solid #5dade2;
+    font-style: italic;
+    border-radius: 5px;
+  }
+  /* FOOTER */
+  footer {
+    background: #5dade2;
+    color: white;
+    text-align: center;
+    padding: 15px;
+  }
+  /* MOBILE MENU */
+  @media (max-width: 768px) {
+    nav {
+      display: none;
+      flex-direction: column;
+      background-color: #5dade2;
+      position: absolute;
+      top: 60px;
+      left: 0;
+      width: 100%;
+    }
+    nav a {
+      padding: 10px;
+      border-top: 1px solid rgba(255,255,255,0.2);
+    }
+    nav.show {
+      display: flex;
+    }
+    .menu-btn {
+      display: block;
+    }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>SAMP Ryzen Hosting</h1>
+  <button class="menu-btn" id="menuBtn">☰</button>
+  <nav id="navMenu">
+    <a href="#home">Home</a>
+    <a href="#paket">Paket</a>
+    <a href="#fitur">Fitur</a>
+    <a href="#testimoni">Testimoni</a>
+  </nav>
+</header>
+
+<section class="hero" id="home">
+  <h2>Hosting GTA SAMP Murah & Cepat</h2>
+  <p>Performa tinggi dengan harga terjangkau untuk server SAMP kamu.</p>
+  <a href="#paket" class="btn">Lihat Paket</a>
+</section>
+
+<section id="paket">
+  <h2 class="section-title">Paket Hosting</h2>
+  <div class="packages">
+    <div class="card">
+      <h3>Paket Basic</h3>
+      <p>Slots: 50</p>
+      <p>Storage: 2GB</p>
+      <p>CPU: 1 Core</p>
+      <p>Rp 15.000 / bulan</p>
+    </div>
+    <div class="card">
+      <h3>Paket Standard</h3>
+      <p>Slots: 100</p>
+      <p>Storage: 5GB</p>
+      <p>CPU: 2 Core</p>
+      <p>Rp 30.000 / bulan</p>
+    </div>
+    <div class="card">
+      <h3>Paket Premium</h3>
+      <p>Slots: 200</p>
+      <p>Storage: 10GB</p>
+      <p>CPU: 4 Core</p>
+      <p>Rp 50.000 / bulan</p>
+    </div>
+  </div>
+</section>
+
+<section id="fitur">
+  <h2 class="section-title">Fitur Unggulan</h2>
+  <div class="features">
+    <div class="feature">⚡ Kecepatan tinggi</div>
+    <div class="feature">🛡 Proteksi DDoS</div>
+    <div class="feature">📈 Uptime 99.9%</div>
+    <div class="feature">📞 Support 24/7</div>
+  </div>
+</section>
+
+<section id="testimoni">
+  <h2 class="section-title">Testimoni</h2>
+  <blockquote>
+    "Pelayanan mantap, server lancar tanpa lag. Recommended banget!"
+  </blockquote>
+  <p>- Andi, Pemilik Server RP</p>
+</section>
+
+<footer>
+  &copy; 2025 SAMP Ryzen Hosting. All Rights Reserved.
+</footer>
+
+<script>
+  const menuBtn = document.getElementById('menuBtn');
+  const navMenu = document.getElementById('navMenu');
+  menuBtn.addEventListener('click', () => {
+    navMenu.classList.toggle('show');
+  });
+</script>
+
+</body>
+</html>
